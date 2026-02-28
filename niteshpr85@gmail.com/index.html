@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JFlats - Authentic Home Food in India</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body class="bg-white text-gray-800 font-sans select-none">
+
+
+    <header class="bg-emerald-500 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold tracking-wide select-text">JTGeats</a>
+            <nav class="space-x-6 hidden md:flex text-lg font-medium">
+                <a href="#" class="hover:underline">Home</a>
+                <a href="#" class="hover:underline">About</a>
+                <a href="#" class="hover:underline">Menu</a>
+                <a href="#" class="hover:underline">Blog</a>
+                <a href="#" class="hover:underline">Contact</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <button aria-label="Search" class="hover:text-emerald-300 focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                </button>
+                <button aria-label="User profile" class="hover:text-emerald-300 focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-3-3.87" />
+                        <path d="M4 21v-2a4 4 0 0 1 3-3.87" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="bg-emerald-500 text-white">
+        <div class="max-w-7xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 max-w-xl space-y-8">
+                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+                    Authentic Home <br />food in India
+                </h1>
+                <p class="text-lg font-light">
+                    JTGeats is a platform where spices, ingredients, homey recipes and authentic flavors come together.
+                </p>
+                <form class="flex max-w-md"
+                    onsubmit="event.preventDefault(); alert('Subscribed with: ' + document.getElementById('emailInput').value); document.getElementById('emailInput').value='';">
+                    <input id="emailInput" type="email"
+                        class="rounded-l-md px-4 py-3 text-gray-900 text-lg focus:outline-none focus:ring-2 focus:ring-emerald-400"
+                        required placeholder="Enter your email address" aria-label="Email address" />
+                    <button type="submit"
+                        class="bg-amber-400 hover:bg-amber-500 transition rounded-r-md px-6 font-semibold text-lg text-gray-900">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+            <div class="md:w-1/2 max-w-lg flex justify-center">
+
+              
+         <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a84a554e-c940-4a7b-97a4-ad4e5e6b0d22.png"
+                    alt="A smiling male chef with a big spoon preparing authentic Indian home food in a clean kitchen, bright and colorful style"
+                    class="w-80 h-auto select-none" onerror="this.style.display='none'" />
+            </div>
+        </div>
+    </section>
+
+
+    <section class="max-w-7xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold mb-10">Home Kitchen</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/588ea2d1-f9d9-4bc7-9dc9-5c26b000a757.png"
+                        alt="Top-down view of delicious golden-brown paneer tikka pieces served on a traditional platter with green chilis and lemon wedges"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Paneer Tikka</h3>
+                    <p class="text-sm text-gray-600">Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹180</span>
+                        <button aria-label="Add Paneer Tikka to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/03eb8253-efb2-4957-9e24-9a707bcacfc7.png"
+                        alt="Bowl of aromatic chicken biryani with saffron rice, garnished with coriander and fried onions, colorful spices visible"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Chicken Biryani</h3>
+                    <p class="text-sm text-gray-600">Non-Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹250</span>
+                        <button aria-label="Add Chicken Biryani to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5168254b-64a9-48e8-8121-09637aa50abb.png"
+                        alt="Golden-brown Masala Dosa served with coconut chutney and sambar in small bowls on a banana leaf styled plate"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Masala Dosa</h3>
+                    <p class="text-sm text-gray-600">Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹120</span>
+                        <button aria-label="Add Masala Dosa to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c2d083a9-cfe9-4d15-ba16-ea198f475bbf.png"
+                        alt="Rich creamy orange butter chicken in a traditional bowl garnished with fresh coriander leaves"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Butter Chicken</h3>
+                    <p class="text-sm text-gray-600">Non-Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹300</span>
+                        <button aria-label="Add Butter Chicken to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4a55391d-a460-42de-bb3b-4bc31b5a86f1.png"
+                        alt="Golden roasted cauliflower and potatoes seasoned with Indian spices garnished with cilantro on a white plate"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Aloo Gobi</h3>
+                    <p class="text-sm text-gray-600">Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹140</span>
+                        <button aria-label="Add Aloo Gobi to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4e132870-d73a-4404-ad30-9fd6477cdf03.png"
+                        alt="Plate of Chole Bhature with chickpea curry on one side and fluffy fried bread on the other with green chutney highlight"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Chole Bhature</h3>
+                    <p class="text-sm text-gray-600">Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹160</span>
+                        <button aria-label="Add Chole Bhature to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9f0fc0dc-2f07-47c1-82ab-4715661a56c9.png"
+                        alt="Traditional fish curry in a bowl with red sauce and curry leaves, steam rising to show hot delicious meal"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Fish Curry</h3>
+                    <p class="text-sm text-gray-600">Non-Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹280</span>
+                        <button aria-label="Add Fish Curry to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fb30712b-8d8a-4897-a43a-67dd47cb32f6.png"
+                        alt="Creamy spinach (palak) curry with cubes of paneer cheese in traditional Indian style bowl"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Palak Paneer</h3>
+                    <p class="text-sm text-gray-600">Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹220</span>
+                        <button aria-label="Add Palak Paneer to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f97c653a-d365-4f7d-8cdf-67b6f17d714b.png"
+                        alt="Steamed soft idlis paired with flavorful sambar lentil soup in a bowl with garnished coriander"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Idli Sambar</h3>
+                    <p class="text-sm text-gray-600">Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹100</span>
+                        <button aria-label="Add Idli Sambar to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4057d294-e38a-4ea4-81e7-c03e4ff73c14.png"
+                        alt="Bowl of rajma red kidney bean curry served with basmati white rice and side of onion salad"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Rajma Chawal</h3>
+                    <p class="text-sm text-gray-600">Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹150</span>
+                        <button aria-label="Add Rajma Chawal to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article
+                class="bg-white rounded-lg border shadow-sm overflow-hidden hover:shadow-lg transition-shadow cursor-pointer select-text">
+                <div class="aspect-w-4 aspect-h-3 overflow-hidden">
+                    <img class="object-cover w-full h-full"
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/792ed962-efc0-4a00-b3be-b701a7a7ace2.png"
+                        alt="Spicy fried chicken 65 pieces garnished with curry leaves and lemon wedges on a rustic plate"
+                        onerror="this.style.display='none'" />
+                </div>
+                <div class="p-4 space-y-1">
+                    <h3 class="font-semibold text-lg">Chicken 65</h3>
+                    <p class="text-sm text-gray-600">Non-Vegetarian</p>
+                    <div class="flex items-center justify-between mt-2">
+                        <span class="font-bold text-emerald-600">₹270</span>
+                        <button aria-label="Add Chicken 65 to cart"
+                            class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+
+    <section class="max-w-7xl mx-auto px-6 pb-16">
+        <h2 class="text-3xl font-bold mb-8">Popular Items</h2>
+        <div class="relative">
+            <button id="prevBtn" class="carousel-button absolute left-0 top-1/2 -translate-y-1/2 z-10">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 rotate-180" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+            </button>
+            <div id="popularItems" class="flex overflow-x-scroll scrollbar-hide space-x-6 py-4 scroll-smooth">
+
+
+                <article class="flex-none w-64 bg-white rounded-lg shadow-lg border select-text cursor-pointer">
+                    <div class="aspect-w-4 aspect-h-3 overflow-hidden rounded-t-lg">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6b255089-82d7-4893-82ea-8992ffdded6e.png"
+                            alt="Rich creamy orange butter chicken in a traditional Indian bowl garnished with fresh coriander leaves"
+                            class="object-cover w-full h-full" onerror="this.style.display='none'" />
+                    </div>
+                    <div class="p-4 space-y-2">
+                        <h3 class="font-semibold text-lg">Butter Chicken</h3>
+                        <p class="text-sm text-gray-600">Non-Vegetarian</p>
+                        <div class="flex items-center justify-between font-semibold text-emerald-600">
+                            <span>₹300</span>
+                            <button aria-label="Add Butter Chicken to cart"
+                                class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="flex-none w-64 bg-white rounded-lg shadow-lg border select-text cursor-pointer">
+                    <div class="aspect-w-4 aspect-h-3 overflow-hidden rounded-t-lg">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8fbd67d4-32c9-4c4f-b0fe-ad3f18ba3b4e.png"
+                            alt="Top-down view of delicious golden-brown paneer tikka pieces served on a traditional platter with green chilis and lemon wedges"
+                            class="object-cover w-full h-full" onerror="this.style.display='none'" />
+                    </div>
+                    <div class="p-4 space-y-2">
+                        <h3 class="font-semibold text-lg">Paneer Tikka</h3>
+                        <p class="text-sm text-gray-600">Vegetarian</p>
+                        <div class="flex items-center justify-between font-semibold text-emerald-600">
+                            <span>₹180</span>
+                            <button aria-label="Add Paneer Tikka to cart"
+                                class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="flex-none w-64 bg-white rounded-lg shadow-lg border select-text cursor-pointer">
+                    <div class="aspect-w-4 aspect-h-3 overflow-hidden rounded-t-lg">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/37151a58-e98a-46c4-b31a-bad7c0358fd0.png"
+                            alt="Bowl of aromatic chicken biryani with saffron rice, garnished with coriander and fried onions, colorful spices visible"
+                            class="object-cover w-full h-full" onerror="this.style.display='none'" />
+                    </div>
+                    <div class="p-4 space-y-2">
+                        <h3 class="font-semibold text-lg">Chicken Biryani</h3>
+                        <p class="text-sm text-gray-600">Non-Vegetarian</p>
+                        <div class="flex items-center justify-between font-semibold text-emerald-600">
+                            <span>₹250</span>
+                            <button aria-label="Add Chicken Biryani to cart"
+                                class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="flex-none w-64 bg-white rounded-lg shadow-lg border select-text cursor-pointer">
+                    <div class="aspect-w-4 aspect-h-3 overflow-hidden rounded-t-lg">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/51820e36-e1dc-470e-aa7b-1c0bc64a5cf2.png"
+                            alt="Golden-brown Masala Dosa served with coconut chutney and sambar in small bowls on a banana leaf styled plate"
+                            class="object-cover w-full h-full" onerror="this.style.display='none'" />
+                    </div>
+                    <div class="p-4 space-y-2">
+                        <h3 class="font-semibold text-lg">Masala Dosa</h3>
+                        <p class="text-sm text-gray-600">Vegetarian</p>
+                        <div class="flex items-center justify-between font-semibold text-emerald-600">
+                            <span>₹120</span>
+                            <button aria-label="Add Masala Dosa to cart"
+                                class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="flex-none w-64 bg-white rounded-lg shadow-lg border select-text cursor-pointer">
+                    <div class="aspect-w-4 aspect-h-3 overflow-hidden rounded-t-lg">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/da1ce94b-76bb-4806-85e2-3ff308f8a464.png"
+                            alt="Golden roasted cauliflower and potatoes seasoned with Indian spices garnished with cilantro on a white plate"
+                            class="object-cover w-full h-full" onerror="this.style.display='none'" />
+                    </div>
+                    <div class="p-4 space-y-2">
+                        <h3 class="font-semibold text-lg">Aloo Gobi</h3>
+                        <p class="text-sm text-gray-600">Vegetarian</p>
+                        <div class="flex items-center justify-between font-semibold text-emerald-600">
+                            <span>₹140</span>
+                            <button aria-label="Add Aloo Gobi to cart"
+                                class="text-amber-400 hover:text-amber-600 font-semibold">Add</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <button id="nextBtn" class="carousel-button absolute right-0 top-1/2 -translate-y-1/2 z-10">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+            </button>
+        </div>
+        <div class="mt-8 text-center">
+            <button class="bg-emerald-500 hover:bg-emerald-600 text-white rounded-md px-6 py-3 font-semibold transition"
+                onclick="alert('Proceeding to order popular items...')" aria-label="Order Popular Items">
+                Organize Order
+            </button>
+        </div>
+    </section>
+
+
+    <section class="bg-gray-100 py-20 px-6 text-center">
+        <h3 class="text-3xl font-extrabold mb-6">
+            We are providing best <br /> home cooked food delivery service.
+        </h3>
+        <div class="max-w-4xl mx-auto relative">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4e48ab1d-e990-4f44-a086-d6117e1ca792.png"
+                alt="Top view of a healthy home cooked Indian meal served in bowls with colorful vegetables and spices on a rustic wooden table"
+                class="rounded-lg w-full object-cover max-h-96" onerror="this.style.display='none'" />
+            <div role="button" tabindex="0" aria-label="Play video about home cooked food delivery"
+                class="play-button absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+                onclick="alert('Play informative video about home cooked food delivery service.');"
+                onkeypress="if(event.key==='Enter' || event.key===' ') { alert('Play informative video about home cooked food delivery service.'); }">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 5v14l11-7z"></path>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="max-w-7xl mx-auto px-6 pb-20 grid grid-cols-1 md:grid-cols-2 items-center gap-12">
+        <form class="bg-white rounded-lg shadow-lg p-8 space-y-6"
+            onsubmit="event.preventDefault(); alert('Thank you, ' + document.getElementById('fullName').value + '. We will contact you soon!'); this.reset();"
+            aria-label="Contact form">
+            <h3 class="text-2xl font-bold mb-4">Do you have a question or want to become a seller?</h3>
+            <label for="fullName" class="block text-sm font-semibold mb-1">Full Name</label>
+            <input id="fullName" type="text" placeholder="Your full name" required
+                class="w-full border border-gray-300 px-4 py-3 rounded-md focus:outline-none focus:ring-2 focus:ring-emerald-400" />
+            <label for="email" class="block text-sm font-semibold mb-1">Email Address</label>
+            <input id="email" type="email" placeholder="Your email address" required
+                class="w-full border border-gray-300 px-4 py-3 rounded-md focus:outline-none focus:ring-2 focus:ring-emerald-400" />
+            <button type="submit"
+                class="bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3 rounded-md w-full">
+                Submit
+            </button>
+        </form>
+        <div class="flex justify-center md:justify-end">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/31a873fa-927e-4c34-9d27-3cc93311dcd5.png"
+                alt="A cheerful delivery person riding a green scooter wearing a green helmet and delivery bag, cartoon style, bright colors"
+                class="max-w-xs w-full select-none" onerror="this.style.display='none'" />
+        </div>
+    </section>
+
+
+    <footer class="bg-emerald-500 text-white py-6 mt-12 select-text">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="font-semibold">© 2024 JTGeats. All rights reserved.</p>
+            <nav class="space-x-4 text-sm font-medium">
+                <a href="#" class="hover:underline">Home</a>
+                <a href="#" class="hover:underline">About</a>
+                <a href="#" class="hover:underline">Menu</a>
+                <a href="#" class="hover:underline">Blog</a>
+                <a href="#" class="hover:underline">Contact</a>
+            </nav>
+            <div class="space-x-4 text-white flex text-lg">
+                <a href="#" aria-label="Link to Facebook" class="hover:text-amber-400" title="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M22 12a10 10 0 1 0-11.617 9.79v-6.93h-2.87v-2.86h2.87V9.596c0-2.834 1.69-4.4 4.28-4.4 1.24 0 2.535.217 2.535.217v2.79h-1.43c-1.408 0-1.85.882-1.85 1.79v2.154h3.133l-.5 2.86h-2.633v6.93A10 10 0 0 0 22 12z" />
+                    </svg>
+                </a>
+                <a href="#" aria-label="Link to Twitter" class="hover:text-amber-400" title="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M23 3a10.9 10.9 0 0 1-3.14.86 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                    </svg>
+                </a>
+                <a href="#" aria-label="Link to Instagram" class="hover:text-amber-400" title="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm8.5 2.5h-8.5a3.25 3.25 0 0 0-3.25 3.25v8.5a3.25 3.25 0 0 0 3.25 3.25h8.5a3.25 3.25 0 0 0 3.25-3.25v-8.5a3.25 3.25 0 0 0-3.25-3.25zm-4.25 3a4.75 4.75 0 1 1 0 9.5 4.75 4.75 0 0 1 0-9.5zm0 2a2.75 2.75 0 1 0 0 5.5 2.75 2.75 0 0 0 0-5.5zm3.25-4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
